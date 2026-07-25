@@ -4,3 +4,16 @@
 
 [node name="Node3D" type="Node3D" unique_id=1453111698]
 script = ExtResource("1_kkvs4")
+
+[node name="Label" type="Label" parent="." unique_id=354932304]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Bienvenido al Sistema Interactivo - Lab 1"
+
+[node name="Button" type="Button" parent="Label" unique_id=1651779863]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 35.0
+offset_right = 72.0
+offset_bottom = 66.0
+text = "Iniciar"
