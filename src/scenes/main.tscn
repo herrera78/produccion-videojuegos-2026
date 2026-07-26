@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c7pyeujenrmmd"]
 
 [ext_resource type="Script" uid="uid://bhd3pgcqmojrj" path="res://src/scripts/main.gd" id="1_kkvs4"]
+[ext_resource type="Script" uid="uid://p11mxibj05wb" path="res://changeScene.gd" id="2_rr2wm"]
 
 [node name="Node3D" type="Node3D" unique_id=1453111698]
 script = ExtResource("1_kkvs4")
@@ -10,10 +11,12 @@ offset_right = 40.0
 offset_bottom = 23.0
 text = "Bienvenido al Sistema Interactivo - Lab 1"
 
-[node name="Button" type="Button" parent="Label" unique_id=1651779863]
-layout_mode = 0
+[node name="Button" type="Button" parent="." unique_id=1651779863]
 offset_left = 15.0
 offset_top = 35.0
 offset_right = 72.0
 offset_bottom = 66.0
 text = "Iniciar"
+script = ExtResource("2_rr2wm")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed_button1"]

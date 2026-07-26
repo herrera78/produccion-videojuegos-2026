@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cxu7jqw2lpqdl"]
+
+[ext_resource type="Script" uid="uid://bhd3pgcqmojrj" path="res://src/scripts/main.gd" id="1_hrx7m"]
+[ext_resource type="Script" uid="uid://p11mxibj05wb" path="res://changeScene.gd" id="2_6tg2c"]
+
+[node name="Node3D" type="Node3D" unique_id=1453111698]
+script = ExtResource("1_hrx7m")
+
+[node name="Label" type="Label" parent="." unique_id=354932304]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Este es el mainLevel1 :D"
+
+[node name="Button" type="Button" parent="." unique_id=1651779863]
+offset_left = 15.0
+offset_top = 35.0
+offset_right = 72.0
+offset_bottom = 66.0
+text = "Volver"
+script = ExtResource("2_6tg2c")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed_button0"]
