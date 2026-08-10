@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://di6t1m7i7flt8"]
+
+[ext_resource type="Script" uid="uid://dh3d1pucxorbg" path="res://src/scenes/config/config_panel.gd" id="1_0mmty"]
+
+[node name="ConfigPanel" type="Control" unique_id=1962194350]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_0mmty")
+
+[node name="Label" type="Label" parent="." unique_id=1344488540]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Panel de Configuración"
+
+[node name="BtnBack" type="Button" parent="." unique_id=1026959186]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 33.0
+offset_right = 147.0
+offset_bottom = 64.0
+text = "Volver al Menú"

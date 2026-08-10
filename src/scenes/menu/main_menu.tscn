@@ -1,10 +1,30 @@
-[gd_scene format=3 uid="uid://c7pyeujenrmmd"]
+[gd_scene format=3 uid="uid://bj3pjbryja3mt"]
 
-[ext_resource type="Script" uid="uid://bhd3pgcqmojrj" path="res://src/scenes/menu/main_menu.gd" id="1_1rk2i"]
-[ext_resource type="Script" uid="uid://p11mxibj05wb" path="res://src/scripts/change_scene.gd" id="2_thlyl"]
+[sub_resource type="GDScript" id="GDScript_56168"]
+script/source = "extends Node
+func _ready() -> void:
+	print(\"Sistema interactivo inicializado con éxito\")
+"
+
+[sub_resource type="GDScript" id="GDScript_aduvf"]
+script/source = "extends Node
+
+func cambiar_de_escena0() -> void:
+	get_tree().change_scene_to_file(\"res://src/scenes/menu/main_menu.tscn\")
+
+func cambiar_de_escena1() -> void:
+	get_tree().change_scene_to_file(\"res://src/scenes/menu/level_1.tscn\")
+
+
+func _on_pressed_button0() -> void:
+	cambiar_de_escena0()
+
+func _on_pressed_button1() -> void:
+	cambiar_de_escena1()
+"
 
 [node name="Node3D" type="Node3D" unique_id=1453111698]
-script = ExtResource("1_1rk2i")
+script = SubResource("GDScript_56168")
 
 [node name="Label" type="Label" parent="." unique_id=354932304]
 offset_right = 40.0
@@ -17,6 +37,6 @@ offset_top = 35.0
 offset_right = 72.0
 offset_bottom = 66.0
 text = "Iniciar"
-script = ExtResource("2_thlyl")
+script = SubResource("GDScript_aduvf")
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed_button1"]

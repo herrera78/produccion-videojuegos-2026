@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b1hbxw0s2yosj"]
+
+[ext_resource type="Script" uid="uid://clrtne4esr4ai" path="res://src/scenes/simulation/step_3_summary.gd" id="1_0avdk"]
+
+[node name="Step3Summary" type="Control" unique_id=1431393849]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_0avdk")
+
+[node name="Label" type="Label" parent="." unique_id=2034461833]
+layout_mode = 0
+offset_right = 216.0
+offset_bottom = 23.0
+text = "Paso 3: Resumen del Pedido"
+
+[node name="BtnMenu" type="Button" parent="." unique_id=1970677672]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 25.0
+offset_right = 60.0
+offset_bottom = 56.0
+text = "Menu"

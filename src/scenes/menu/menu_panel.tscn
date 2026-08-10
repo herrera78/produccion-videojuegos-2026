@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b6fji7i7ypl38"]
+
+[ext_resource type="Script" uid="uid://dpyitg736oecp" path="res://src/scenes/menu/menu_panel.gd" id="1_3fi7p"]
+
+[node name="MenuPanel" type="Control" unique_id=443574986]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_3fi7p")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1631867227]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BtnSimulacion" type="Button" parent="VBoxContainer" unique_id=1025088102]
+layout_mode = 2
+text = "Simulación"
+
+[node name="BtnConfig" type="Button" parent="VBoxContainer" unique_id=1856797524]
+layout_mode = 2
+text = "Configuración"
+
+[node name="BtnCredits" type="Button" parent="VBoxContainer" unique_id=973293222]
+layout_mode = 2
+text = "Créditos"
+
+[node name="BtnExit" type="Button" parent="VBoxContainer" unique_id=1240632034]
+layout_mode = 2
+text = "Exit"

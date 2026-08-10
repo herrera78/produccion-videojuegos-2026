@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://enor3jhie26p"]
+
+[ext_resource type="Script" uid="uid://xao7xj73r0c" path="res://src/core/main_app.gd" id="1_yy4rq"]
+
+[node name="MainApp" type="Node3D" unique_id=779520319]
+script = ExtResource("1_yy4rq")
+
+[node name="SceneContainer" type="Control" parent="." unique_id=973141597]
+layout_mode = 3
+anchors_preset = 0

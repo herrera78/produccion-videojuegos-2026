@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Guia-Laboratorio-2"
-run/main_scene="uid://c7pyeujenrmmd"
+run/main_scene="uid://enor3jhie26p"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://src/assets/ui/icon.svg"
+
+[autoload]
+
+EventBus="*uid://crvuq0ssl0e7l"
 
 [physics]
 

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://4a4wkjio0kyk"]
+
+[ext_resource type="Script" uid="uid://d32uoxusugf2a" path="res://src/scenes/simulation/step_2_ingredients.gd" id="1_021y6"]
+
+[node name="Step2Ingredients" type="Control" unique_id=400323854]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_021y6")
+
+[node name="Label" type="Label" parent="." unique_id=2129804262]
+layout_mode = 0
+offset_right = 214.0
+offset_bottom = 23.0
+text = "Paso 2: Agrega Ingredientes"
+
+[node name="BtnBack" type="Button" parent="." unique_id=1070297935]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 28.0
+offset_right = 51.0
+offset_bottom = 59.0
+text = "Back"
+
+[node name="BtnNext" type="Button" parent="." unique_id=162969309]
+layout_mode = 0
+offset_left = 121.0
+offset_top = 28.0
+offset_right = 166.0
+offset_bottom = 59.0
+text = "Next"

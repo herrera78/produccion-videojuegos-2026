@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://d4axqepmd5p1u"]
+
+[ext_resource type="Script" uid="uid://shhcq24rhxdt" path="res://src/scenes/simulation/step_1_base.gd" id="1_vfrwq"]
+
+[node name="Step1Base" type="Control" unique_id=1728625531]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_vfrwq")
+
+[node name="Label" type="Label" parent="." unique_id=60054090]
+layout_mode = 0
+offset_right = 324.0
+offset_bottom = 28.0
+text = "Paso 1: Elige tu base - Hamburguesa/Pizza"
+
+[node name="BtnNext" type="Button" parent="." unique_id=1207890492]
+layout_mode = 0
+offset_left = 100.999985
+offset_top = 30.999998
+offset_right = 145.99998
+offset_bottom = 62.0
+text = "Next"
